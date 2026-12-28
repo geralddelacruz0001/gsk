@@ -1,0 +1,12 @@
+body { display: flex; align-items: center; justify-content: center; padding: 1.5rem; }
+.box { width: min(100%, 400px); padding: 2.4rem 2rem; text-align: center; border-radius: 28px; border: 1px solid rgba(245,197,66,.28); background: linear-gradient(165deg, rgba(36,27,9,.82), rgba(8,7,5,.94) 60%); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 40px 90px rgba(0,0,0,.65), 0 0 60px rgba(212,160,23,.16), inset 0 1px 0 rgba(255,255,255,.07); animation: rise .9s var(--ease) both; }
+#logo-canvas { width: min(100%, 290px); margin: 0 auto .6rem; }
+h1 { font-size: .8rem; letter-spacing: .32em; text-transform: uppercase; color: var(--main); margin-bottom: 1.6rem; }
+p { color: var(--muted); line-height: 1.7; margin-bottom: 1.4rem; }
+.bar { height: 4px; border-radius: 4px; overflow: hidden; background: rgba(245,197,66,.15); margin-bottom: 1.4rem; }
+.bar::after { content: ''; display: block; height: 100%; background: linear-gradient(90deg, var(--mid), var(--light)); transform-origin: left; animation: fill 3s linear both; }
+@keyframes fill { from { transform: scaleX(0); } }
+a { color: var(--light); font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+.out { padding: .9rem 1.6rem; border: 0; border-radius: 999px; cursor: pointer; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; font-size: .75rem; color: #1a1204; background: linear-gradient(100deg, var(--light), var(--mid)); }
